@@ -1,5 +1,5 @@
 Python: (This is digital notes)
-Worksheet - number [Status ✅/❌]
+Worksheet - number [Status ✅/❌/⚠️]
 
 Worksheet - 01 [✅]
 Worksheet - 02 [✅]

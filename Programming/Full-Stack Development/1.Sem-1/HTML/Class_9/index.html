@@ -1,0 +1,90 @@
+<!--
+WORKSHEET SUMMARY: Class 9 — HTML in Depth (Lists, Links, Iframes & Forms)
+
+1. Lists (Part 1 — Order Out of Chaos)
+   - Setup 4_HTML/index.html and courses.html with Live Server.
+   - <ul> + <li>: Unordered (bulleted) list for items where sequence does not matter.
+   - <ol> + <li>: Ordered (numbered) list for step-by-step instructions or rankings.
+   - <dl> + <dt> + <dd>: Description/definition list for term-description or key-value pairs.
+
+2. Links & Paths (Part 2 — The Captain's Hook)
+   - Relative paths: `./Pages/about.html` (from current folder) vs `/4_HTML/Pages/about.html` (from server root).
+   - Special & external links: Absolute URLs (`https://...`), `mailto:`, `tel:`, and same-page jumps (`#footer`).
+   - `target` attribute: `_self` (default, same tab), `_blank` (new tab), `_parent` / `_top` (for iframe contexts).
+
+3. Images & Iframes (Part 3 — The Visual Toolkit)
+   - <img> embeds images with configurable width/height and `alt` fallback text if loading fails.
+   - <iframe> embeds external HTML documents (e.g., YouTube videos, Google Maps) or third-party ad scripts.
+   - Sites like Amazon block iframe embedding via security headers (X-Frame-Options / CSP), whereas Flipkart allows it.
+
+4. Forms & Inputs (Part 4 — Fill in the Blanks)
+   - <form> gathers user data using <input> (`text`, `number`, `submit`), attributes (`name`, `placeholder`, `value`, `required`), and <button>.
+   - Selection controls: <select>/<option> (dropdown), `type="radio"` (pick one option per group), `type="checkbox"` (pick multiple options).
+   - Wrap-up: `git add .`, `git commit -m "HTML in depth"`, `git push`.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class-9</title>
+</head>
+<body>
+    <head>
+        <h1>This is Class-9 Worksheet</h1>
+        <a href="./form.html">Click here(Forms)</a>
+    </head>
+
+    <main>
+        <h2>This is Unordered list(ul)</h2>
+        <ul>
+            <li>Coffee</li>
+            <li>Tea</li>
+            <li>Milk</li>
+        </ul>
+
+        <h2>This is Ordered List</h2>
+        <ol>
+            <li>Coffee</li>
+            <li>Tea</li>
+            <li>Milk</li>
+        </ol>
+
+        <h2>This is Decriptive/Definition list</h2>
+        <dl>
+            <dt>Coffee</dt>
+            <dl>Coffee is made up of Coffee seeds</dl>
+
+            <dt>Tea</dt>
+            <dl>Tea is made up of Tea leaves</dl>
+
+            <dt>Milk</dt>
+            <dl>Milk is a natural item</dl>
+        </dl>
+
+        <h2><strong>Concepty - Types of Links</strong></h2>
+        <img src="./Screenshot 2026-11-29 131628.png" height="500px" alt="">
+
+        <h2>Concept - The target attribute</h2>
+        <img src="./Screenshot 2026-11-29 131828.png" height="400px" alt="">
+
+        <h2>Concept - The &lt;iframe&gt;</h2>
+        <p>this tag is used to embed another HTML document directly within the current page.</p>
+
+        <h3>Example-1</h3>
+        <p>This Works</p>
+        <iframe src="https://www.flipkart.com/" width="250" height="400"></iframe>
+
+        <h3>Example-2</h3>
+        <p>This did not work as amazon refused to connect</p>
+        <iframe src="https://www.amazon.com" frameborder="0"></iframe>
+
+        <h3>Example-3 (embed a youtube video)</h3>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/Wb8Tq_HD4E8?si=AU9A_NsGzg-RZpMY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <h3>Example-4 (embed a Google map)</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4700.117280533898!2d77.0996514754941!3d28.45064467576477!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d19220666d747%3A0xdee03acaecb19d54!2sDLF%20Camellias!5e1!3m2!1sen!2sin!4v1795939509439!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </main>
+</body>
+</html>

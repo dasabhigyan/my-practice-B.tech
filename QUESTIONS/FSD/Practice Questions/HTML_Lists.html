@@ -1,0 +1,86 @@
+<!--
+=============================================================================
+HTML Lists - Classic Masala Tea Recipe
+=============================================================================
+
+Problem Description:
+Design a semantic HTML page displaying the recipe for "Classic Indian Masala
+Tea", using semantic lists to separate order-independent collections
+(ingredients) from sequential workflows (preparation steps).
+
+Requirements:
+1. Document Structure & Headings:
+   - Provide a single primary document heading (<h1>): Classic Masala Tea Recipe
+   - Structure content into two logical sections with distinct sub-headings:
+     1. Ingredients
+     2. Preparation Steps
+
+2. Ingredients Section:
+   - Group raw ingredients inside an unordered list (<ul>) with
+     id="ingredients-list".
+   - Include at least 4 primary ingredients:
+     * Water (1 cup)
+     * Milk (1/2 cup)
+     * Tea Leaves / Chai Patti (1 tsp)
+     * Sugar (1 tsp)
+   - Within the "Tea Leaves / Chai Patti (1 tsp)" list item, nest a secondary
+     unordered sub-list (<ul>) with at least 2 aromatic spices:
+     * Crushed Cardamom
+     * Grated Ginger
+
+3. Preparation Steps:
+   - Structure the cooking procedure inside an ordered list (<ol>) with
+     id="procedure-list".
+   - List steps in sequential order with at least 4 numbered stages:
+     1. Boil water in a saucepan over medium heat.
+     2. Add spices and tea leaves; simmer for 2 minutes.
+     3. Add milk and sugar, bringing the tea to a gentle boil.
+     4. Turn off the heat, strain through a sieve into a cup, and serve hot.
+
+4. Quality & Semantic Standards:
+   - Do not use generic containers (<div> or <p>) to simulate bullet points
+     or list items.
+=============================================================================
+-->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classic Masala Tea Recipe</title>
+</head>
+<body>
+<h1>Classic Masala Tea Recipe</h1>
+
+  <section>
+    <h2>Ingredients</h2>
+    <ul id="ingredients-list">
+      <li>Water (1 cup)</li>
+      <li>Milk (1/2 cup)</li>
+      <li>
+        Tea Leaves / Chai Patti (1 tsp)
+        <ul>
+          <li>Crushed Cardamom</li>
+          <li>Grated Ginger</li>
+        </ul>
+      </li>
+      <li>Sugar (1 tsp)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Preparation Steps</h2>
+    <ol id="procedure-list">
+      <li>Boil water in a saucepan over medium heat.</li>
+      <li>Add spices and tea leaves; simmer for 2 minutes.</li>
+      <li>Add milk and sugar, bringing the tea to a gentle boil.</li>
+      <li>Turn off the heat, strain through a sieve into a cup, and serve hot.</li>
+    </ol>
+  </section>
+ </body>
+</html>
