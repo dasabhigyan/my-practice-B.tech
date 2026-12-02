@@ -17,9 +17,7 @@ Day - 1 (30.11.2026)
 ⚠️unable to complete due to Work in College
 ----------------------------------------------------------------
 Day - 2 (01.12.2026)
-1. Day-1 pre Maths []
-2. Day-1 pre FSD []
-3. Day-1 pre Python []
+1. Day-1 pre Maths [✅]
 4. Day-1 FSD Worksheet []
 5. Day-1 Python Worksheet []
 6. Day-2 pre Maths []
@@ -28,3 +26,5 @@ Day - 2 (01.12.2026)
 9. Day-2 FSD Worksheet []
 10. Day-2 Python Worksheet []
 11. Day-2 Maths Worksheet []
+3. Day-1 pre Python []
+2. Day-1 pre FSD []

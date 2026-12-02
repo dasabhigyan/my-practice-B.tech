@@ -1,0 +1,21 @@
+*******************Day 1***************************
+1. Day 1 pre Maths [✅]
+2. Day 1 class Maths [✅]
+3. Day 1 pre FSD [❌]
+4. Day 1 class FSD [❌]
+5. Day 1 pre Python [❌]
+6. Day 1 class Python [❌]
+*******************Day 2***************************
+1. Day 1 pre Maths [❌]
+2. Day 1 class Maths [❌]
+3. Day 1 pre FSD [❌]
+4. Day 1 class FSD [✅]
+5. Day 1 pre Python [❌]
+6. Day 1 class Python [❌]
+*******************Day 3***************************
+1. Day 1 pre Maths [❌]
+2. Day 1 class Maths [❌]
+3. Day 1 pre FSD [❌]
+4. Day 1 class FSD [❌]
+5. Day 1 pre Python [❌]
+6. Day 1 class Python [❌]
