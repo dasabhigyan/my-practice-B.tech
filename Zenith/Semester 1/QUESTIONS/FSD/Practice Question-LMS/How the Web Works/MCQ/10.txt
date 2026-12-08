@@ -1,0 +1,7 @@
+Q10: Suppose a shopping website displays this frontend logic:
+if (cartTotal >= 1000) {
+   applyDiscount();
+}
+A developer assumes that because the button and UI enforce this condition, users cannot obtain the discount for smaller purchases. A user modifies the frontend code in their browser and sends a request claiming their cart total is ₹100. What is the most important reason the backend must independently validate the order?
+
+Answer: D - Browser-side code is controlled by the user and therefore cannot be trusted for security-sensitive business rules

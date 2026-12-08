@@ -1,0 +1,3 @@
+Q6: A student visits www.example.com at 10:00 AM. At that time, DNS resolves the domain to 203.0.113.10. At 10:30 AM, the website owner changes the DNS record so that www.example.com points to 203.0.113.50. The DNS record has a TTL of 1 hour. The student refreshes the website at 10:35 AM and the browser still connects to 203.0.113.10, while another student who had never visited the website before connects to 203.0.113.50. Which explanation is most accurate?
+
+Answer: C - The first student's browser or an intermediate DNS resolver may still have the old DNS response cached within its TTL

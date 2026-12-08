@@ -1,0 +1,3 @@
+Q8: Consider: Browser -> Load Balancer -> Backend 1 | Backend 2 | Backend 3 -> Database. Which change would most directly allow the application to handle more simultaneous requests without changing the database?
+
+Answer: A - Add more backend instances behind the load balancer

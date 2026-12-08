@@ -1,0 +1,3 @@
+Q1: Consider an e-commerce website. A user clicks "Buy Now". The browser immediately changes the button to "Processing...", but the order is not considered successful until the server verifies authentication, checks inventory, calculates the final price, and creates the order. Which statement best describes the division of responsibility?
+
+Answer: A - The frontend handles the user interaction, while the backend performs trusted business logic and communicates with persistent data

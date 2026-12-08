@@ -1,30 +1,48 @@
 ***************************************************
 In FSD till part 4 till session 3 
-*******************Day 1***************************
-1. Day 1 pre Maths [✅]
-2. Day 1 class Maths [✅]
-3. Day 1 pre FSD [✅]
-4. Day 1 class FSD [✅]
-5. Day 1 pre Python [✅]
-6. Day 1 class Python [✅]
-*******************Day 2***************************
-1. Day 2 pre Maths [❌]
-2. Day 2 class Maths [❌]
-3. Day 2 pre FSD [✅]
-4. Day 2 class FSD [✅]
-5. Day 2 pre Python [❌]
-6. Day 2 class Python [❌]
-*******************Day 3***************************
-1. Day 3 pre Maths [❌]
-2. Day 3 class Maths [❌]
-3. Day 3 pre FSD [✅]
-4. Day 3 class FSD [✅]
-5. Day 3 pre Python [❌]
-6. Day 3 class Python [❌]
-*******************Day 4***************************
-1. Day 4 pre Maths [❌]
-2. Day 4 class Maths [❌]
-3. Day 4 pre FSD [❌]
-4. Day 4 class FSD [❌]
-5. Day 4 pre Python [❌]
-6. Day 4 class Python [❌]
+*******************Day 1(30.11.2026)***************************
+1. Session 1 class Maths [✅]
+2. Session 1 class FSD [✅]
+3. Session 1 class Python [✅]
+*******************Day 2(01.12.2026)***************************
+1. Session 2 class Maths [❌]
+2. Session 2 class FSD [✅]
+3. Session 2 class Python [✅]
+*******************Day 3(02.12.2026)***************************
+1. Session 3 class Maths [❌]
+2. Session 3 class FSD [✅]
+3. Session 3 class Python [✅]
+*******************Day 4(03.12.2026)***************************
+1. Session 4 class Maths [❌]
+2. Session 4 class FSD [❌]
+3. Session 4.1 FSD []
+4. Session 4 class Python [✅]
+*******************Day 5(04.12.2026)***************************
+1. Session 5 class Maths [❌]
+2. Session 5 class FSD [❌]
+3. Session 5 class Python [❌]
+*******************Day 6(03.12.2026)***************************
+1. Session 6 class Maths [❌]
+2. Session 6 class FSD [❌]
+3. Session 6 class Python [❌]
+4. FSD mock test
+*******************Day 7(03.12.2026)***************************
+1. Session 7 class Maths [❌]
+2. Session 7 class FSD [❌]
+3. Session 7 class Python [❌]
+4. Python mock test
+*******************Day 8(03.12.2026)***************************
+1. Session 8 class Maths [❌]
+2. Session 8 class FSD [❌]
+3. Session 8 class Python [❌]
+4. Maths mock test
+*******************Day 9(03.12.2026)***************************
+1. Session 9 class Maths [❌]
+2. Session 9 class FSD [❌]
+3. Session 9 class Python [❌]
+4. FSD project(20%)
+*******************Day 10(03.12.2026)***************************
+1. Session 10 class Maths [❌]
+2. Session 10 class FSD [❌]
+3. Session 10 class Python [❌]
+4. Python Project(20%)

@@ -1,0 +1,3 @@
+Q11: A popular website resolves to multiple IP addresses: example.com -> 203.0.113.10, 203.0.113.11, 203.0.113.12. A student concludes: "This means the website has three separate domain names." What is the best response?
+
+Answer: C - Incorrect — one domain can resolve to multiple IP addresses, often for availability, distribution, or traffic-management purposes

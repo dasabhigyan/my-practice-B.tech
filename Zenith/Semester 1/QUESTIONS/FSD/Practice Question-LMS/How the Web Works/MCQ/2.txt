@@ -1,0 +1,3 @@
+Q2: Which statement best describes the relationship between DNS and HTTP?
+
+Answer: B - DNS helps determine where a domain should be reached, while HTTP defines how web resources are requested and transferred

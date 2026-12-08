@@ -1,0 +1,3 @@
+Q7: A student reports: "The website works when I open https://203.0.113.20, but https://example.com doesn't work." The web server itself is confirmed to be running and accepting HTTPS connections on 203.0.113.20. Which investigation would be the most logical first step?
+
+Answer: B - Check whether example.com resolves correctly through DNS and whether the expected DNS record points toward the server or load balancer

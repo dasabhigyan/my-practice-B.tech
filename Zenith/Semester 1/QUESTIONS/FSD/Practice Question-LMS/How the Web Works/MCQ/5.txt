@@ -1,0 +1,3 @@
+Q5: A website runs three backend servers: Server A, Server B, and Server C. Users access https://example.com, but DNS returns the same IP address for everyone. Traffic is then distributed across the three backend servers. Which architecture most likely explains this setup?
+
+Answer: B - The public IP can belong to a load balancer, which forwards incoming requests to backend servers

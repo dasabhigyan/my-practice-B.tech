@@ -1,0 +1,3 @@
+Q3: Why is it generally preferable for a browser to receive data from a backend server rather than directly querying the database?
+
+Answer: D - The backend can enforce authentication, authorization, validation, business rules, and control exactly what data is exposed
