@@ -1,0 +1,85 @@
+***************************************************
+In FSD till part 4 till session 3 
+*******************Day 1(30.11.2026)***************************
+1. Session 1 class Maths [✅]
+2. Session 1 class FSD [✅]
+3. Session 1 class Python [✅]
+*******************Day 2(01.12.2026)***************************
+1. Session 2 class Maths [❌]
+2. Session 2 class FSD [✅]
+3. Session 2 class Python [✅]
+*******************Day 3(02.12.2026)***************************
+1. Session 3 class Maths [❌]
+2. Session 3 class FSD [✅]
+3. Session 3 class Python [✅]
+*******************Day 4(03.12.2026)***************************
+1. Session 4 class Maths [❌]
+2. Session 4 class FSD [❌]
+3. Session 4.1 FSD []
+4. Session 4 class Python [✅]
+*******************Day 5(04.12.2026)***************************
+1. Session 5 class Maths [❌]
+2. Session 5 class FSD [❌]
+3. Session 5 class Python [❌]
+*******************Day 6(03.12.2026)***************************
+1. Session 6 class Maths [❌]
+2. Session 6 class FSD [❌]
+3. Session 6 class Python [❌]
+4. FSD mock test
+*******************Day 7(03.12.2026)***************************
+1. Session 7 class Maths [❌]
+2. Session 7 class FSD [❌]
+3. Session 7 class Python [❌]
+4. Python mock test
+*******************Day 8(03.12.2026)***************************
+1. Session 8 class Maths [❌]
+2. Session 8 class FSD [❌]
+3. Session 8 class Python [❌]
+4. Maths mock test
+*******************Day 9(03.12.2026)***************************
+1. Session 9 class Maths [❌]
+2. Session 9 class FSD [❌]
+3. Session 9 class Python [❌]
+4. FSD project(20%)
+*******************Day 10(03.12.2026)***************************
+1. Session 10 class Maths [❌]
+2. Session 10 class FSD [❌]
+3. Session 10 class Python [❌]
+4. Python Project(20%)
+
+
+A. FSD
+1. Session 1 [✅]
+2. Session 2 [✅]
+3. Session 3 [✅]
+4. Session 4 []
+5. Session 4.1 []
+6. Session 5 []
+7. Session 6 []
+8. Session 7 []
+9. Session 8 []
+10. Session 9 []
+11. Session 10 []
+B. Python
+1. Session 1 [✅]
+2. Session 2 [✅]
+3. Session 3 [✅]
+4. Session 4 [✅]
+5. Session 5 [✅]
+6. Session 6 []
+7. Session 7 []
+8. Session 8 []
+11. Session 8 (New)
+9. Session 9 []
+10. Session 10 []
+C. Mathematics
+1. Session 1 [✅]
+2. Session 2 []
+3. Session 3 []
+4. Session 4 []
+5. Session 5 []
+6. Session 6 []
+7. Session 7 []
+8. Session 8 []
+9. Session 9 []
+10. Session 10 []
